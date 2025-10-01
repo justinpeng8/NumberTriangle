@@ -89,8 +89,17 @@ public class NumberTriangle {
      *
      */
     public int retrieve(String path) {
-        // TODO implement this method
-        return -1;
+        NumberTriangle currentTriangle = this;
+        char[] steps = path.toCharArray();
+        for (char step : steps) {
+            if (step == 'l') {
+                currentTriangle = currentTriangle.left;
+            } else {
+                currentTriangle = currentTriangle.right;
+            }
+
+        }
+        return currentTriangle.getRoot();
     }
 
     /** Read in the NumberTriangle structure from a file.
