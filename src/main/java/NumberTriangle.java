@@ -89,7 +89,7 @@ public class NumberTriangle {
      *
      */
     public int retrieve(String path) {
-        // TODO implement this method
+        //edit
         return -1;
     }
 
